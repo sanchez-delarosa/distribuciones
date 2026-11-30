@@ -27,6 +27,16 @@ export default {
     b: '\\frac{(n+1)\\,p}{1-p}',
     p0: '(1-p)^{n}',
   },
+  extras: [
+    {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = \\lfloor (n + 1)p \\rfloor \\quad \\big(\\text{y } (n + 1)p - 1 \\text{ si } (n + 1)p \\in \\mathbb{Z}\\big)',
+    },
+    {
+      etiqueta: 'Mediana',
+      tex: '\\text{Med}(X) \\in \\big\\{\\lfloor np \\rfloor,\\, \\lceil np \\rceil\\big\\} \\quad (\\text{exactamente } np \\text{ si } np \\in \\mathbb{Z})',
+    },
+  ],
   propiedades: [
     { letra: 'C', detalle: 'X_i \\sim \\text{Bin}(n_i, p) \\Rightarrow \\sum_i X_i \\sim \\text{Bin}\\Big(\\sum_i n_i,\\, p\\Big)' },
   ],

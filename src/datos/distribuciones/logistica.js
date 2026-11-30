@@ -25,6 +25,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\text{Moda}(X) = \\mu',
+    },
+    {
       etiqueta: 'Cuantiles (función logit)',
       tex: 'F^{-1}(p) = \\mu + s\\,\\ln\\!\\left(\\frac{p}{1 - p}\\right)',
     },

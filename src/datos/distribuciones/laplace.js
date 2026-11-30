@@ -22,6 +22,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\text{Moda}(X) = \\mu',
+    },
+    {
       etiqueta: 'Desviación media absoluta',
       tex: 'E\\big[|X - \\mu|\\big] = b',
     },

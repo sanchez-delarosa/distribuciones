@@ -22,6 +22,7 @@ export default {
     fgm: 'M_X(t) = \\exp\\left(\\mu t + \\frac{\\sigma^{2} t^{2}}{2}\\right)',
   },
   extras: [
+    { etiqueta: 'Mediana y moda', tex: '\\text{Med}(X) = \\text{Moda}(X) = \\mu' },
     { etiqueta: 'Valor en riesgo', tex: '\\operatorname{VaR}_{\\alpha}(X) = \\mu + \\sigma z_{\\alpha}, \\quad z_{\\alpha} = \\Phi^{-1}(\\alpha)' },
     { etiqueta: 'TVaR', tex: '\\operatorname{TVaR}_{\\alpha}(X) = \\mu + \\sigma \\frac{\\phi(z_{\\alpha})}{1 - \\alpha}' },
     {

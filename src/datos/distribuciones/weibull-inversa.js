@@ -34,8 +34,8 @@ export default {
       tex: '\\operatorname{VaR}_p(X) = \\theta\\,(-\\ln p)^{-1/\\tau}',
     },
     {
-      etiqueta: 'Moda',
-      tex: '\\text{Moda}(X) = \\theta\\,\\left(\\frac{\\tau}{\\tau + 1}\\right)^{1/\\tau}',
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\theta\\,(\\ln 2)^{-1/\\tau}, \\qquad \\text{Moda}(X) = \\theta\\,\\left(\\frac{\\tau}{\\tau + 1}\\right)^{1/\\tau}',
     },
   ],
   propiedades: [

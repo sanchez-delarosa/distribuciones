@@ -29,6 +29,10 @@ export default {
       tex: 'Y = X + r \\implies E[Y] = r\\,\\frac{N + 1}{K + 1}',
     },
     {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = \\begin{cases} \\left\\lfloor \\dfrac{(r - 1)(N - K - 1)}{K - 1} \\right\\rfloor, & r > 1,\\ K > 1 \\\\[6pt] 0, & r = 1 \\end{cases}',
+    },
+    {
       etiqueta: 'Equivalencia con Beta-Binomial',
       tex: 'P(X = x) = \\binom{N - K}{x}\\frac{\\operatorname{B}(x + r,\\, N - K - x + K - r + 1)}{\\operatorname{B}(r,\\, K - r + 1)}',
     },

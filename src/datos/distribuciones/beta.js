@@ -32,6 +32,10 @@ export default {
       tex: '\\text{Moda}(X) = \\frac{\\alpha - 1}{\\alpha + \\beta - 2}, \\quad \\alpha > 1,\\ \\beta > 1',
     },
     {
+      etiqueta: 'Mediana (casos cerrados y aproximación)',
+      tex: '\\text{Med}(X) = \\begin{cases} 1/2, & \\alpha = \\beta \\\\ 2^{-1/\\alpha}, & \\beta = 1 \\\\ 1 - 2^{-1/\\beta}, & \\alpha = 1 \\\\ \\approx \\dfrac{\\alpha - 1/3}{\\alpha + \\beta - 2/3}, & \\alpha, \\beta > 1 \\end{cases}',
+    },
+    {
       etiqueta: 'Simetría por reflexión',
       tex: '1 - X \\sim \\text{Beta}(\\beta, \\alpha)',
     },

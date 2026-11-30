@@ -43,6 +43,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Moda (pico de muertes)',
+      tex: 't_{\\text{moda}} = \\frac{1}{\\ln c}\\,\\ln\\!\\left(\\frac{\\ln c - 2A + \\sqrt{(\\ln c)^{2} - 4A\\ln c}}{2B}\\right), \\quad \\ln c \\ge 4A',
+    },
+    {
       etiqueta: 'Representación por riesgos competitivos (mínimo)',
       tex: 'T_x = \\min\\big(T_{\\text{acc}},\\, T_{\\text{env}}\\big), \\quad T_{\\text{acc}} \\sim \\text{Exp}(A) \\;\\perp\\; T_{\\text{env}} \\sim \\text{Gompertz}(B, c)',
     },

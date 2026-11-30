@@ -26,6 +26,12 @@ export default {
     fgp: 'P_X(z) = \\left(\\frac{p}{1 - (1-p)\\,z}\\right)^{r}, \\quad |z| < \\frac{1}{1-p}',
   },
   claseAB: { clase: '(a, b, 0)', a: '1-p', b: '(r-1)(1-p)', p0: 'p^{r}' },
+  extras: [
+    {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = \\begin{cases} \\left\\lfloor \\dfrac{(r - 1)(1 - p)}{p} \\right\\rfloor, & r > 1 \\\\[6pt] 0, & r \\le 1 \\end{cases}',
+    },
+  ],
   propiedades: [
     { letra: 'C', detalle: 'X_i \\sim \\text{BN}_{F}(r_i, p) \\Rightarrow \\sum_i X_i \\sim \\text{BN}_{F}\\Big(\\sum_i r_i,\\, p\\Big)' },
   ],

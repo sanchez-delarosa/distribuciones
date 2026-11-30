@@ -24,6 +24,12 @@ export default {
     fgp: 'P_X(z) = \\frac{p}{1 - (1-p)\\,z}, \\quad |z| < \\frac{1}{1-p}',
   },
   claseAB: { clase: '(a, b, 0)', a: '1-p', b: '0', p0: 'p' },
+  extras: [
+    {
+      etiqueta: 'Moda y mediana',
+      tex: '\\text{Moda}(X) = 0, \\qquad \\text{Med}(X) = \\left\\lceil \\frac{-\\ln 2}{\\ln(1 - p)} \\right\\rceil - 1',
+    },
+  ],
   propiedades: [
     { letra: 'F', detalle: 'P(X \\ge m + n \\mid X \\ge m) = P(X \\ge n)' },
     { letra: 'M', detalle: 'X_i \\sim \\text{Geo}_{F}(p_i) \\Rightarrow \\min_i X_i \\sim \\text{Geo}_{F}\\Big(1 - \\prod_i (1-p_i)\\Big)' },

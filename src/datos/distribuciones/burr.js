@@ -37,8 +37,8 @@ export default {
       tex: '\\operatorname{VaR}_p(X) = \\theta\\,\\big[(1 - p)^{-1/\\alpha} - 1\\big]^{1/\\gamma}',
     },
     {
-      etiqueta: 'Moda',
-      tex: '\\text{Moda}(X) = \\theta\\,\\left(\\frac{\\gamma - 1}{\\alpha\\gamma + 1}\\right)^{1/\\gamma}, \\quad \\gamma > 1',
+      etiqueta: 'Mediana y Moda',
+      tex: '\\text{Med}(X) = \\theta\\,\\big(2^{1/\\alpha} - 1\\big)^{1/\\gamma}, \\qquad \\text{Moda}(X) = \\theta\\,\\left(\\frac{\\gamma - 1}{\\alpha\\gamma + 1}\\right)^{1/\\gamma}\\ (\\gamma > 1)',
     },
   ],
   propiedades: [

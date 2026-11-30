@@ -24,6 +24,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\frac{\\beta}{\\xi}\\big(2^{\\xi} - 1\\big), \\qquad \\text{Moda}(X) = 0\\ (\\xi \\ge -1)',
+    },
+    {
       etiqueta: 'Exceso medio lineal sobre el umbral d',
       tex: 'e(d) = E[X - d \\mid X > d] = \\frac{\\beta + \\xi\\,d}{1 - \\xi}, \\quad \\xi < 1',
     },

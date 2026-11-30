@@ -19,6 +19,7 @@ export default {
     fgm: 'M_Z(t) = e^{t^{2}/2}',
   },
   extras: [
+    { etiqueta: 'Mediana y moda', tex: '\\text{Med}(Z) = \\text{Moda}(Z) = 0' },
     { etiqueta: 'Simetría', tex: '\\Phi(-z) = 1 - \\Phi(z)' },
     { etiqueta: 'Momentos pares', tex: 'E[Z^{2k}] = (2k - 1)!! = 1 \\cdot 3 \\cdot 5 \\cdots (2k - 1)' },
     { etiqueta: 'Valor en riesgo', tex: '\\operatorname{VaR}_{\\alpha}(Z) = z_{\\alpha} = \\Phi^{-1}(\\alpha)' },

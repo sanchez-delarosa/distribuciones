@@ -21,6 +21,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Mediana y antimoda (mínimo de densidad)',
+      tex: '\\text{Med}(X) = \\frac{a + b}{2}, \\qquad \\text{Antimoda}(X) = \\frac{a + b}{2} \\quad (\\text{modas en los extremos } a \\text{ y } b)',
+    },
+    {
       etiqueta: 'Leyes del arcoseno de Lévy en [0, 1]',
       tex: '\\int_{0}^{1} \\mathbf{1}_{\\{B_t > 0\\}}\\,dt \\;\\stackrel{d}{=}\\; \\sup\\{t \\in [0, 1] : B_t = 0\\} \\;\\stackrel{d}{=}\\; \\operatorname{arg\\,max}_{t \\in [0, 1]} B_t \\;\\sim\\; \\text{Arcoseno}(0, 1)',
     },

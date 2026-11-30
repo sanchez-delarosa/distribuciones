@@ -20,6 +20,12 @@ export default {
     media: 'E[X] = n \\frac{K}{N}',
     varianza: '\\operatorname{Var}(X) = n \\frac{K}{N} \\left(1 - \\frac{K}{N}\\right) \\frac{N-n}{N-1}',
   },
+  extras: [
+    {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = \\left\\lfloor \\frac{(n + 1)(K + 1)}{N + 2} \\right\\rfloor',
+    },
+  ],
   notas: [
     'El factor $\\frac{N-n}{N-1}$ es la corrección por población finita: sin reemplazo, la varianza es menor que la de una binomial con $p = K/N$.',
     'Su función generadora de momentos no tiene una forma cerrada sencilla (se expresa con la función hipergeométrica).',

@@ -25,6 +25,12 @@ export default {
     fgm: 'M_Y(t) = \\left(\\frac{p\\,e^{t}}{1 - (1-p)\\,e^{t}}\\right)^{r}, \\quad t < -\\ln(1-p)',
     fgp: 'P_Y(z) = \\left(\\frac{p\\,z}{1 - (1-p)\\,z}\\right)^{r}, \\quad |z| < \\frac{1}{1-p}',
   },
+  extras: [
+    {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(Y) = r + \\left\\lfloor \\frac{(r - 1)(1 - p)}{p} \\right\\rfloor',
+    },
+  ],
   propiedades: [
     { letra: 'C', detalle: 'Y_i \\sim \\text{BN}_{E}(r_i, p) \\Rightarrow \\sum_i Y_i \\sim \\text{BN}_{E}\\Big(\\sum_i r_i,\\, p\\Big)' },
   ],

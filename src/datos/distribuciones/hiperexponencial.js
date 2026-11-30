@@ -28,6 +28,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = 0 \\quad (f(x) \\text{ es estrictamente decreciente en } [0, \\infty))',
+    },
+    {
       etiqueta: 'Momentos de orden k',
       tex: 'E[X^{k}] = k!\\left(\\frac{p}{\\lambda_1^{k}} + \\frac{1 - p}{\\lambda_2^{k}}\\right)',
     },

@@ -25,6 +25,7 @@ export default {
     varianza: '\\operatorname{Var}(X) = \\frac{\\alpha\\,\\theta^{2}}{(\\alpha - 1)^{2}(\\alpha - 2)}, \\quad \\alpha > 2',
   },
   extras: [
+    { etiqueta: 'Mediana y moda', tex: '\\text{Med}(X) = \\theta\\,2^{1/\\alpha}, \\qquad \\text{Moda}(X) = \\theta' },
     { etiqueta: 'Momentos', tex: 'E[X^{k}] = \\frac{\\alpha\\,\\theta^{k}}{\\alpha - k}, \\quad k < \\alpha' },
     { etiqueta: 'Valor en riesgo', tex: '\\operatorname{VaR}_{p}(X) = \\theta\\,(1 - p)^{-1/\\alpha}' },
     { etiqueta: 'TVaR', tex: '\\operatorname{TVaR}_{p}(X) = \\frac{\\alpha}{\\alpha - 1}\\,\\operatorname{VaR}_{p}(X), \\quad \\alpha > 1' },

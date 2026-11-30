@@ -31,6 +31,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = \\begin{cases} 0, & \\pi_0 + (1 - \\pi_0)e^{-\\lambda} \\ge (1 - \\pi_0)\\dfrac{e^{-\\lambda}\\lambda^{m}}{m!} \\\\[6pt] m = \\lfloor \\lambda \\rfloor, & \\text{en caso contrario} \\end{cases}',
+    },
+    {
       etiqueta: 'Índice de dispersión (sobredispersión)',
       tex: '\\frac{\\operatorname{Var}(X)}{E[X]} = 1 + \\pi_0\\lambda > 1 \\quad (\\pi_0 > 0)',
     },

@@ -24,6 +24,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Moda conjunta y mediana/moda condicional',
+      tex: '\\text{Moda}(X, Y) = (\\mu_X, \\mu_Y), \\qquad \\text{Med}(Y \\mid X = x) = \\text{Moda}(Y \\mid X = x) = E[Y \\mid X = x]',
+    },
+    {
       etiqueta: 'Independencia si y sólo si ρ = 0',
       tex: 'X \\perp Y \\iff \\rho = 0 \\quad (\\text{propiedad exclusiva de la normal conjunta})',
     },

@@ -43,8 +43,8 @@ export default {
   },
   extras: [
     {
-      etiqueta: 'Cuantiles (edad mediana al fallecer)',
-      tex: 'F^{-1}(u) = \\frac{1}{\\ln c}\\,\\ln\\!\\left(1 - \\frac{\\ln c}{B}\\ln(1 - u)\\right)',
+      etiqueta: 'Mediana y cuantiles',
+      tex: '\\text{Med}(T_x) = \\frac{1}{\\ln c}\\,\\ln\\!\\left(1 + \\frac{\\ln c}{B}\\ln 2\\right), \\qquad F^{-1}(u) = \\frac{1}{\\ln c}\\,\\ln\\!\\left(1 - \\frac{\\ln c}{B}\\ln(1 - u)\\right)',
     },
     {
       etiqueta: 'Moda de la edad al fallecer (pico de muertes)',

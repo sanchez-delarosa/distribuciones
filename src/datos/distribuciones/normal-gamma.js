@@ -24,6 +24,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(\\mu \\mid \\tau) = \\text{Moda}(\\mu \\mid \\tau) = \\mu_0, \\qquad \\text{Moda}(\\mu, \\tau) = \\left(\\mu_0,\\, \\frac{\\alpha - 1/2}{\\beta}\\right)',
+    },
+    {
       etiqueta: 'Actualización de hiperparámetros con n observaciones',
       tex: '\\kappa_n = \\kappa_0 + n, \\qquad \\mu_n = \\frac{n}{\\kappa_0 + n}\\,\\bar{x} + \\frac{\\kappa_0}{\\kappa_0 + n}\\,\\mu_0',
     },

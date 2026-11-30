@@ -32,6 +32,10 @@ export default {
       etiqueta: 'Caso Beta-Geométrica (r = 1)',
       tex: 'P(X = k) = \\frac{\\alpha\\,\\operatorname{B}(\\alpha + 1,\\, \\beta + k)}{\\operatorname{B}(\\alpha, \\beta)}, \\quad E[X] = \\frac{\\beta}{\\alpha - 1}',
     },
+    {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = \\begin{cases} \\left\\lfloor \\dfrac{(r - 1)(\\beta - 1) - 1}{\\alpha + 1} \\right\\rfloor + 1, & (r - 1)(\\beta - 1) \\ge \\alpha + 2 \\\\[6pt] 0, & \\text{en caso contrario} \\end{cases}',
+    },
   ],
   propiedades: [],
   notas: [

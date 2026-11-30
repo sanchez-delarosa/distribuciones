@@ -24,6 +24,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\text{Moda}(X) = 0',
+    },
+    {
       etiqueta: 'Construcción estocástica',
       tex: 'T = \\frac{Z}{\\sqrt{V / \\nu}} \\sim t(\\nu), \\quad Z \\sim N(0,1) \\perp V \\sim \\chi^2(\\nu)',
     },

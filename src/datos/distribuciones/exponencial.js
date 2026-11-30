@@ -21,6 +21,7 @@ export default {
     fgm: 'M_X(t) = \\frac{\\lambda}{\\lambda - t}, \\quad t < \\lambda',
   },
   extras: [
+    { etiqueta: 'Mediana y moda', tex: '\\text{Med}(X) = \\frac{\\ln 2}{\\lambda}, \\qquad \\text{Moda}(X) = 0' },
     { etiqueta: 'Momentos', tex: 'E[X^{k}] = \\frac{k!}{\\lambda^{k}}, \\quad k = 1, 2, \\dots' },
     { etiqueta: 'Valor en riesgo', tex: '\\operatorname{VaR}_{\\alpha}(X) = -\\frac{\\ln(1 - \\alpha)}{\\lambda}' },
     { etiqueta: 'TVaR', tex: '\\operatorname{TVaR}_{\\alpha}(X) = \\operatorname{VaR}_{\\alpha}(X) + \\frac{1}{\\lambda}' },

@@ -18,7 +18,13 @@ export default {
     fgm: 'M_X(t) = 1 - p + p\\,e^{t}',
     fgp: 'P_X(z) = 1 - p + p\\,z',
   },
-  extras: [{ etiqueta: 'Momentos', tex: 'E[X^{k}] = p, \\quad k = 1, 2, \\dots' }],
+  extras: [
+    { etiqueta: 'Momentos', tex: 'E[X^{k}] = p, \\quad k = 1, 2, \\dots' },
+    {
+      etiqueta: 'Moda y mediana',
+      tex: '\\text{Moda}(X) = \\text{Med}(X) = \\begin{cases} 0, & p < 1/2 \\\\ \\{0, 1\\}, & p = 1/2 \\\\ 1, & p > 1/2 \\end{cases}',
+    },
+  ],
   propiedades: [
     { letra: 'P', detalle: 'X_i \\sim \\text{Bernoulli}(p_i) \\Rightarrow \\prod_i X_i \\sim \\text{Bernoulli}\\Big(\\prod_i p_i\\Big)' },
     { letra: 'M', detalle: '\\min_i X_i \\sim \\text{Bernoulli}\\Big(\\prod_i p_i\\Big)' },

@@ -21,6 +21,16 @@ export default {
     fgp: 'P_X(z) = e^{\\lambda (z - 1)}',
   },
   claseAB: { clase: '(a, b, 0)', a: '0', b: '\\lambda', p0: 'e^{-\\lambda}' },
+  extras: [
+    {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = \\lfloor \\lambda \\rfloor \\quad (\\text{y } \\lambda - 1 \\text{ si } \\lambda \\in \\mathbb{N})',
+    },
+    {
+      etiqueta: 'Mediana (cota de Choi)',
+      tex: '\\text{Med}(X) \\approx \\left\\lfloor \\lambda + \\frac{1}{3} - \\frac{0.02}{\\lambda} \\right\\rfloor',
+    },
+  ],
   propiedades: [
     { letra: 'C', detalle: 'X_i \\sim \\text{Poisson}(\\lambda_i) \\Rightarrow \\sum_i X_i \\sim \\text{Poisson}\\Big(\\sum_i \\lambda_i\\Big)' },
   ],

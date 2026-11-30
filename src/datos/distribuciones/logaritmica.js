@@ -27,6 +27,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = 1 \\quad (P(X = k) \\text{ es estrictamente decreciente para } k \\ge 1)',
+    },
+    {
       etiqueta: 'Teorema de Quenouille (Poisson compuesta)',
       tex: 'N \\sim \\text{Poisson}\\!\\big(-r\\ln(1 - p)\\big),\\; X_i \\perp \\text{Log}(p) \\implies \\sum_{i=1}^{N} X_i \\sim \\text{BN}_F(r,\\, 1 - p)',
     },

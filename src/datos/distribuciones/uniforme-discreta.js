@@ -20,6 +20,12 @@ export default {
     fgm: 'M_X(t) = \\frac{e^{at}\\big(1 - e^{(b - a + 1)t}\\big)}{(b - a + 1)(1 - e^{t})}, \\quad t \\ne 0',
     fgp: 'P_X(z) = \\frac{z^{a}\\big(1 - z^{b - a + 1}\\big)}{(b - a + 1)(1 - z)}, \\quad z \\ne 1',
   },
+  extras: [
+    {
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\frac{a + b}{2}, \\qquad \\text{Moda}(X) = \\text{cualquier } x \\in \\{a, a + 1, \\dots, b\\}',
+    },
+  ],
   propiedades: [
     { letra: 'R', detalle: 'X \\mid X > k \\sim \\text{Unif}_{D}(k + 1,\\, b), \\quad a \\le k < b' },
     { letra: 'V', detalle: 'X = a + \\lfloor (b - a + 1)U \\rfloor, \\quad U \\sim \\text{Uniforme}(0, 1)' },

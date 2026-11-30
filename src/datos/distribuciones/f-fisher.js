@@ -34,8 +34,8 @@ export default {
       tex: '\\frac{1}{X} \\sim F(\\nu_2, \\nu_1) \\implies F_{1 - \\alpha}(\\nu_1, \\nu_2) = \\frac{1}{F_{\\alpha}(\\nu_2, \\nu_1)}',
     },
     {
-      etiqueta: 'Moda',
-      tex: '\\text{Moda}(X) = \\frac{\\nu_1 - 2}{\\nu_1}\\cdot\\frac{\\nu_2}{\\nu_2 + 2}, \\quad \\nu_1 > 2',
+      etiqueta: 'Moda y mediana (caso simétrico ν₁ = ν₂)',
+      tex: '\\text{Moda}(X) = \\frac{\\nu_1 - 2}{\\nu_1}\\cdot\\frac{\\nu_2}{\\nu_2 + 2}\\ (\\nu_1 > 2), \\qquad \\text{Med}(X) = 1\\ (\\text{cuando } \\nu_1 = \\nu_2)',
     },
   ],
   propiedades: [

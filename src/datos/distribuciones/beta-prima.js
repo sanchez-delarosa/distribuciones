@@ -29,8 +29,8 @@ export default {
       tex: 'E[X^{k}] = \\frac{\\operatorname{B}(\\alpha + k,\\, \\beta - k)}{\\operatorname{B}(\\alpha, \\beta)}, \\quad -\\alpha < k < \\beta',
     },
     {
-      etiqueta: 'Moda',
-      tex: '\\text{Moda}(X) = \\frac{\\alpha - 1}{\\beta + 1}, \\quad \\alpha \\ge 1',
+      etiqueta: 'Moda y mediana (casos cerrados)',
+      tex: '\\text{Moda}(X) = \\frac{\\alpha - 1}{\\beta + 1}\\ (\\alpha \\ge 1), \\qquad \\text{Med}(X) = \\begin{cases} 1, & \\alpha = \\beta \\\\ 2^{1/\\beta} - 1, & \\alpha = 1 \\end{cases}',
     },
   ],
   propiedades: [

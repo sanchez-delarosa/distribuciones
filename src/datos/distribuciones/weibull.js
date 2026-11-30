@@ -34,6 +34,10 @@ export default {
     { etiqueta: 'Momentos', tex: 'E[X^{k}] = \\frac{1}{\\lambda^{k}}\\,\\Gamma\\!\\left(1 + \\frac{k}{\\tau}\\right)' },
     { etiqueta: 'Valor en riesgo', tex: '\\operatorname{VaR}_{\\alpha}(X) = \\frac{\\big(-\\ln(1 - \\alpha)\\big)^{1/\\tau}}{\\lambda}' },
     { etiqueta: 'Mediana', tex: '\\text{Mediana}(X) = \\frac{(\\ln 2)^{1/\\tau}}{\\lambda}' },
+    {
+      etiqueta: 'Moda',
+      tex: '\\text{Moda}(X) = \\begin{cases} \\dfrac{1}{\\lambda}\\left(\\dfrac{\\tau - 1}{\\tau}\\right)^{1/\\tau}, & \\tau > 1 \\\\[6pt] 0, & \\tau \\le 1 \\end{cases}',
+    },
   ],
   propiedades: [
     { letra: 'S', detalle: 'cX \\sim \\text{Weibull}(\\tau,\\, \\lambda / c), \\quad c > 0' },

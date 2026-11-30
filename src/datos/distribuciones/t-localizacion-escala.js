@@ -24,6 +24,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\text{Moda}(X) = \\mu',
+    },
+    {
       etiqueta: 'Distribución posterior de μ (priori de Jeffreys)',
       tex: '\\mu \\mid \\mathbf{x} \\sim t_{n - 1}\\!\\left(\\bar{x},\\; \\frac{s^{2}}{n}\\right)',
     },

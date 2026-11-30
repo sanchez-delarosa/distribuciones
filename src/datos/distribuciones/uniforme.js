@@ -22,6 +22,7 @@ export default {
     fgm: 'M_X(t) = \\begin{cases} \\frac{e^{bt} - e^{at}}{t(b - a)} & t \\ne 0 \\\\ 1 & t = 0 \\end{cases}',
   },
   extras: [
+    { etiqueta: 'Mediana y moda', tex: '\\text{Med}(X) = \\frac{a + b}{2}, \\qquad \\text{Moda}(X) = \\text{cualquier } x \\in [a, b]' },
     { etiqueta: 'Valor en riesgo', tex: '\\operatorname{VaR}_{\\alpha}(X) = a + \\alpha(b - a)' },
     { etiqueta: 'TVaR', tex: '\\operatorname{TVaR}_{\\alpha}(X) = a + \\frac{1 + \\alpha}{2}(b - a)' },
     {

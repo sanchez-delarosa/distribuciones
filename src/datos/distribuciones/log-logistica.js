@@ -36,8 +36,8 @@ export default {
       tex: '\\operatorname{VaR}_p(X) = \\theta\\,\\left(\\frac{p}{1 - p}\\right)^{1/\\gamma}',
     },
     {
-      etiqueta: 'Mediana',
-      tex: '\\text{Med}(X) = \\theta',
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\theta, \\qquad \\text{Moda}(X) = \\begin{cases} \\theta\\left(\\dfrac{\\gamma - 1}{\\gamma + 1}\\right)^{1/\\gamma}, & \\gamma > 1 \\\\[6pt] 0, & \\gamma \\le 1 \\end{cases}',
     },
   ],
   propiedades: [

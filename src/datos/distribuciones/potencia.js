@@ -21,6 +21,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Mediana y moda',
+      tex: '\\text{Med}(X) = \\theta\\,2^{-1/\\alpha}, \\qquad \\text{Moda}(X) = \\begin{cases} \\theta, & \\alpha > 1 \\\\ [0, \\theta], & \\alpha = 1 \\\\ 0, & \\alpha < 1 \\end{cases}',
+    },
+    {
       etiqueta: 'Momentos',
       tex: 'E[X^{k}] = \\frac{\\alpha}{\\alpha + k}\\,\\theta^{k}',
     },

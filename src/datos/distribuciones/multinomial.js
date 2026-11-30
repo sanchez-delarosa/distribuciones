@@ -37,6 +37,10 @@ export default {
       tex: 'X_i \\sim \\text{Bin}(n, p_i)',
     },
     {
+      etiqueta: 'Moda y mediana marginal',
+      tex: '\\text{Moda}(X_i) = \\lfloor (n + 1)p_i \\rfloor, \\qquad \\text{Med}(X_i) \\in \\big\\{\\lfloor np_i \\rfloor,\\, \\lceil np_i \\rceil\\big\\}',
+    },
+    {
       etiqueta: 'Distribución condicional',
       tex: 'X_i \\mid X_j = x_j \\sim \\text{Bin}\\!\\left(n - x_j,\\; \\frac{p_i}{1 - p_j}\\right)',
     },

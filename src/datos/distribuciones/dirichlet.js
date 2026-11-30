@@ -23,6 +23,10 @@ export default {
   },
   extras: [
     {
+      etiqueta: 'Moda en el símplex',
+      tex: '\\text{Moda}(X_i) = \\frac{\\alpha_i - 1}{\\alpha_0 - k}, \\quad \\alpha_i > 1',
+    },
+    {
       etiqueta: 'Covarianza entre componentes',
       tex: '\\operatorname{Cov}(X_i, X_j) = -\\frac{\\alpha_i\\,\\alpha_j}{\\alpha_0^{2}(\\alpha_0 + 1)}, \\quad i \\ne j',
     },
