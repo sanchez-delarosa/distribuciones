@@ -53,6 +53,9 @@ export class Panel {
     const etqDensidad = d.tipo === 'discreta' ? 'fmp P(X = x)' : 'fdp f(x)';
     const f = d.formulas;
 
+    const extrasModaMed = (d.extras ?? []).filter((e) => /moda|mediana/i.test(e.etiqueta));
+    const extrasOtros = (d.extras ?? []).filter((e) => !/moda|mediana/i.test(e.etiqueta));
+
     const filasFormulas = [
       ['Soporte', d.soporte],
       [d.tipo === 'discreta' ? 'Función de masa' : 'Función de densidad', f.densidad],
@@ -60,10 +63,11 @@ export class Panel {
       f.supervivencia && ['Supervivencia', f.supervivencia],
       f.riesgo && ['Función de riesgo', f.riesgo],
       ['Media', f.media],
+      ...extrasModaMed.map((e) => [e.etiqueta, e.tex]),
       ['Varianza', f.varianza],
       f.fgm && ['Generadora de momentos', f.fgm],
       f.fgp && ['Generadora de probabilidades', f.fgp],
-      ...(d.extras ?? []).map((e) => [e.etiqueta, e.tex]),
+      ...extrasOtros.map((e) => [e.etiqueta, e.tex]),
     ].filter(Boolean);
 
     const sal = salientes.get(d.id) ?? [];
