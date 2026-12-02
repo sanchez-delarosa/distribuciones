@@ -259,6 +259,7 @@ export class Mapa {
               <line class="nt-campana-base" x1="6" y1="56" x2="174" y2="56" />
               ${esNormal ? '<line class="nt-campana-eje" x1="90" y1="11" x2="90" y2="56" />' : ''}
               <path class="nt-campana-curva" d="M 6 56 C 36 56, 48 44, 62 29 C 72 18, 80 11, 90 11 C 100 11, 108 18, 118 29 C 132 44, 144 56, 174 56" />
+              ${esNormal ? '<path class="nt-campana-pulso" pathLength="100" d="M 6 56 C 36 56, 48 44, 62 29 C 72 18, 80 11, 90 11 C 100 11, 108 18, 118 29 C 132 44, 144 56, 174 56" />' : ''}
             </svg>`
           : '';
       tarjeta.innerHTML = `

@@ -176,6 +176,34 @@ body {
   stroke-opacity: 0.36;
 }
 
+@keyframes recorrer-campana {
+  0% {
+    stroke-dashoffset: 24;
+    stroke-opacity: 0;
+  }
+  8% {
+    stroke-opacity: 0.92;
+  }
+  44% {
+    stroke-opacity: 0.92;
+  }
+  56%,
+  100% {
+    stroke-dashoffset: -102;
+    stroke-opacity: 0;
+  }
+}
+
+.nt-campana-pulso {
+  fill: none;
+  stroke: color-mix(in srgb, var(--texto) 30%, var(--color-materia));
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-dasharray: 22 130;
+  stroke-dashoffset: 24;
+  animation: recorrer-campana 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
 .nodo-tarjeta.destacada-normal:hover .nt-campana-area,
 .nodo-tarjeta.destacada-normal.seleccionada .nt-campana-area {
   fill-opacity: 0.21;
@@ -205,6 +233,18 @@ body {
 
 .nodo-tarjeta.materia-oculta .nt-campana {
   opacity: 0.15;
+}
+
+.nodo-tarjeta.materia-oculta .nt-campana-pulso {
+  animation-play-state: paused;
+  stroke-opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nt-campana-pulso {
+    animation: none;
+    stroke-opacity: 0;
+  }
 }
 
 .nt-arriba {
