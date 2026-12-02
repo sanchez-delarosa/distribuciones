@@ -82,157 +82,105 @@ body {
   box-shadow: 0 0 0 2.5px var(--color-materia), 0 10px 28px rgba(0, 0, 0, 0.35);
 }
 
-/* ── Resplandor especial: Distribución Normal y Normal estándar ────── */
-@property --ang-glow {
-  syntax: '<angle>';
-  inherits: false;
-  initial-value: 0deg;
-}
-
-@keyframes girar-borde-normal {
-  to {
-    --ang-glow: 360deg;
-  }
-}
-
-@keyframes pulso-aura-normal {
-  0%,
-  100% {
-    opacity: 0.42;
-    transform: scale(0.985);
-  }
-  50% {
-    opacity: 0.74;
-    transform: scale(1.035);
-  }
-}
-
-@keyframes pulso-normal-std {
-  0%,
-  100% {
-    box-shadow:
-      0 6px 20px rgba(0, 0, 0, 0.24),
-      0 0 14px color-mix(in srgb, var(--color-materia) 28%, transparent);
-  }
-  50% {
-    box-shadow:
-      0 8px 24px rgba(0, 0, 0, 0.28),
-      0 0 24px color-mix(in srgb, var(--color-materia) 50%, transparent),
-      0 0 8px color-mix(in srgb, var(--acento) 35%, transparent);
-  }
+/* ── Detalle matemático: Campana de Gauss y borde fino doble en Normal ─ */
+.nodo-tarjeta.destacada-normal,
+.nodo-tarjeta.destacada-normal-std {
+  position: relative;
+  overflow: hidden;
 }
 
 .nodo-tarjeta.destacada-normal {
+  overflow: visible;
+  border-color: color-mix(in srgb, var(--color-materia) 88%, transparent);
+  outline: 1px solid color-mix(in srgb, var(--color-materia) 48%, transparent);
+  outline-offset: 2.5px;
+}
+
+.nodo-tarjeta.destacada-normal:hover {
+  outline-color: var(--color-materia);
+}
+
+.nodo-tarjeta.destacada-normal.seleccionada {
+  outline-color: transparent;
+}
+
+.nodo-tarjeta.destacada-normal .nt-arriba,
+.nodo-tarjeta.destacada-normal .nt-formula,
+.nodo-tarjeta.destacada-normal .nt-abajo,
+.nodo-tarjeta.destacada-normal-std .nt-arriba,
+.nodo-tarjeta.destacada-normal-std .nt-formula,
+.nodo-tarjeta.destacada-normal-std .nt-abajo {
   position: relative;
-  isolation: isolate;
-  border-color: transparent;
-  box-shadow:
-    0 8px 26px rgba(0, 0, 0, 0.32),
-    0 0 24px color-mix(in srgb, var(--color-materia) 36%, transparent);
+  z-index: 1;
 }
 
-.nodo-tarjeta.destacada-normal::before {
-  content: '';
+.nt-campana {
   position: absolute;
-  inset: -2px;
-  padding: 2.2px;
-  border-radius: 13px;
-  background: conic-gradient(
-    from var(--ang-glow),
-    var(--color-materia),
-    var(--discreta),
-    var(--acento),
-    var(--continua),
-    var(--color-materia)
-  );
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  mask-composite: exclude;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
   pointer-events: none;
-  animation: girar-borde-normal 4.5s linear infinite;
+  z-index: 0;
+  transition: opacity 0.2s ease;
 }
 
-.nodo-tarjeta.destacada-normal::after {
-  content: '';
-  position: absolute;
-  inset: -6px;
-  border-radius: 16px;
-  background: conic-gradient(
-    from var(--ang-glow),
-    color-mix(in srgb, var(--color-materia) 75%, transparent),
-    color-mix(in srgb, var(--discreta) 70%, transparent),
-    color-mix(in srgb, var(--acento) 75%, transparent),
-    color-mix(in srgb, var(--continua) 70%, transparent),
-    color-mix(in srgb, var(--color-materia) 75%, transparent)
-  );
-  filter: blur(11px);
-  z-index: -1;
-  pointer-events: none;
-  animation:
-    girar-borde-normal 4.5s linear infinite,
-    pulso-aura-normal 3.4s ease-in-out infinite;
+.nt-campana-area {
+  fill: var(--color-materia);
+  fill-opacity: 0.09;
+  transition: fill-opacity 0.2s ease;
 }
 
-.nodo-tarjeta.destacada-normal .nt-formula {
-  text-shadow: 0 0 14px color-mix(in srgb, var(--color-materia) 38%, transparent);
+.nt-campana-curva {
+  fill: none;
+  stroke: var(--color-materia);
+  stroke-width: 1.35;
+  stroke-opacity: 0.28;
+  transition: stroke-opacity 0.2s ease;
 }
 
-.nodo-tarjeta.destacada-normal-std {
-  position: relative;
-  isolation: isolate;
-  border-color: transparent;
-  animation: pulso-normal-std 4.4s ease-in-out infinite;
+.nt-campana-base {
+  stroke: var(--color-materia);
+  stroke-width: 0.7;
+  stroke-opacity: 0.16;
 }
 
-.nodo-tarjeta.destacada-normal-std::before {
-  content: '';
-  position: absolute;
-  inset: -1.5px;
-  padding: 1.6px;
-  border-radius: 12px;
-  background: conic-gradient(
-    from var(--ang-glow),
-    color-mix(in srgb, var(--color-materia) 82%, transparent),
-    color-mix(in srgb, var(--acento) 55%, transparent),
-    color-mix(in srgb, var(--continua) 72%, transparent),
-    color-mix(in srgb, var(--color-materia) 82%, transparent)
-  );
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  mask-composite: exclude;
-  pointer-events: none;
-  animation: girar-borde-normal 7.5s linear infinite;
+.nt-campana-eje {
+  stroke: var(--color-materia);
+  stroke-width: 0.85;
+  stroke-dasharray: 2.5 2.5;
+  stroke-opacity: 0.24;
 }
 
-:root[data-tema='solarized-clear'] .nodo-tarjeta.destacada-normal::after,
-:root[data-tema='atom-one-light'] .nodo-tarjeta.destacada-normal::after {
-  filter: blur(9px);
-  opacity: 0.34;
+.nodo-tarjeta.destacada-normal:hover .nt-campana-area,
+.nodo-tarjeta.destacada-normal.seleccionada .nt-campana-area {
+  fill-opacity: 0.15;
 }
 
-.nodo-tarjeta.materia-oculta::before,
-.nodo-tarjeta.materia-oculta::after {
-  opacity: 0 !important;
-  animation-play-state: paused;
+.nodo-tarjeta.destacada-normal:hover .nt-campana-curva,
+.nodo-tarjeta.destacada-normal.seleccionada .nt-campana-curva {
+  stroke-opacity: 0.48;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .nodo-tarjeta.destacada-normal::before,
-  .nodo-tarjeta.destacada-normal::after,
-  .nodo-tarjeta.destacada-normal-std,
-  .nodo-tarjeta.destacada-normal-std::before {
-    animation: none;
-  }
+.nodo-tarjeta.destacada-normal-std .nt-campana-area {
+  fill-opacity: 0.05;
+}
+
+.nodo-tarjeta.destacada-normal-std .nt-campana-curva {
+  stroke-opacity: 0.18;
+}
+
+.nodo-tarjeta.destacada-normal-std .nt-campana-base {
+  stroke-opacity: 0.1;
+}
+
+.nodo-tarjeta.destacada-normal-std:hover .nt-campana-curva,
+.nodo-tarjeta.destacada-normal-std.seleccionada .nt-campana-curva {
+  stroke-opacity: 0.34;
+}
+
+.nodo-tarjeta.materia-oculta .nt-campana {
+  opacity: 0.15;
 }
 
 .nt-arriba {

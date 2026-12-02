@@ -233,15 +233,13 @@ export class Mapa {
       // Resplandor suave detrás de la tarjeta con el color de su materia.
       const esNormal = d.id === 'normal';
       const esNormalStd = d.id === 'normal-estandar';
-      const escalaBaseX = esNormal ? 380 : esNormalStd ? 305 : 260;
-      const escalaBaseY = esNormal ? 215 : esNormalStd ? 168 : 140;
       const brillo = new THREE.Sprite(
         new THREE.SpriteMaterial({
-          map: TEX_BRILLO, color, transparent: true, opacity: esNormal ? 0.52 : 0.38,
+          map: TEX_BRILLO, color, transparent: true, opacity: 0.38,
           blending: THREE.AdditiveBlending, depthWrite: false, depthTest: false,
         }),
       );
-      brillo.scale.set(escalaBaseX, escalaBaseY, 1);
+      brillo.scale.set(260, 140, 1);
       brillo.renderOrder = 1;
 
       // Tarjeta HTML en CSS2D (con nombre, materia, chips de propiedades y notación en KaTeX).
@@ -254,7 +252,17 @@ export class Mapa {
       const letras = (d.propiedades ?? [])
         .map((q) => `<span class="chip-prop" title="${escaparHTML(q.letra)}">${q.letra}</span>`)
         .join('');
+      const campanaSvg =
+        esNormal || esNormalStd
+          ? `<svg class="nt-campana" viewBox="0 0 180 64" preserveAspectRatio="none" aria-hidden="true">
+              <path class="nt-campana-area" d="M 6 56 C 36 56, 48 44, 62 29 C 72 18, 80 11, 90 11 C 100 11, 108 18, 118 29 C 132 44, 144 56, 174 56 Z" />
+              <line class="nt-campana-base" x1="6" y1="56" x2="174" y2="56" />
+              ${esNormal ? '<line class="nt-campana-eje" x1="90" y1="11" x2="90" y2="56" />' : ''}
+              <path class="nt-campana-curva" d="M 6 56 C 36 56, 48 44, 62 29 C 72 18, 80 11, 90 11 C 100 11, 108 18, 118 29 C 132 44, 144 56, 174 56" />
+            </svg>`
+          : '';
       tarjeta.innerHTML = `
+        ${campanaSvg}
         <div class="nt-arriba">
           <span class="punto punto-materia"></span>
           <span class="nt-nombre">${escaparHTML(d.nombre)}</span>
@@ -292,10 +300,7 @@ export class Mapa {
 
       g.add(brillo, golpe, etiqueta);
       this.grupoGrafo.add(g);
-      this.nodos.set(d.id, {
-        d, g, brillo, golpe, etiqueta, tarjeta, hw, hh, alfa: 1, alfaEtiqueta: 1,
-        esNormal, esNormalStd, escalaBaseX, escalaBaseY,
-      });
+      this.nodos.set(d.id, { d, g, brillo, golpe, etiqueta, tarjeta, hw, hh, alfa: 1, alfaEtiqueta: 1 });
     }
 
     // Agrupa las relaciones por par no ordenado para separar flechas paralelas.
@@ -695,18 +700,7 @@ export class Mapa {
 
     for (const n of this.nodos.values()) {
       n.alfa += (n.objetivo - n.alfa) * 0.18;
-      let maxBrillo = this.tema?.esClaro ? 0.14 : 0.38;
-      if (n.esNormal) {
-        const onda = reducirMovimiento ? 0.5 : 0.5 + 0.5 * Math.sin(t * 2.2);
-        maxBrillo = (this.tema?.esClaro ? 0.26 : 0.62) * (0.76 + 0.36 * onda);
-        const fEsc = 1 + 0.08 * onda;
-        n.brillo.scale.set(n.escalaBaseX * fEsc, n.escalaBaseY * fEsc, 1);
-      } else if (n.esNormalStd) {
-        const onda = reducirMovimiento ? 0.5 : 0.5 + 0.5 * Math.sin(t * 1.7 + 1.2);
-        maxBrillo = (this.tema?.esClaro ? 0.19 : 0.46) * (0.85 + 0.22 * onda);
-        const fEsc = 1 + 0.04 * onda;
-        n.brillo.scale.set(n.escalaBaseX * fEsc, n.escalaBaseY * fEsc, 1);
-      }
+      const maxBrillo = this.tema?.esClaro ? 0.14 : 0.38;
       n.brillo.material.opacity = maxBrillo * n.alfa;
       const ae = n.ocultaMateria ? 0.08 * (n.alfa / 0.04) : 0.22 + 0.78 * n.alfa;
       if (Math.abs(ae - n.alfaEtiqueta) > 0.01) {
