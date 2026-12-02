@@ -90,6 +90,7 @@ export class Panel {
           <button class="pestana activa" data-vista="densidad" role="tab">${etqDensidad}</button>
           <button class="pestana" data-vista="fda" role="tab">FDA F(x)</button>
           ${d.superficie ? `<button class="pestana" data-vista="3d" role="tab">Superficie 3D</button>` : ''}
+          <button class="pestana boton-ejes activa" id="btn-ejes-fijos" type="button" aria-pressed="true" title="Mantener los ejes fijos al mover los parámetros para apreciar estiramientos, compresiones y desplazamientos">🔒 Ejes fijos</button>
         </div>
         <div id="lienzo-2d-caja"></div>
         <div id="lienzo-3d-caja" hidden>
@@ -243,10 +244,20 @@ export class Panel {
       });
     }
 
-    for (const btn of this.cuerpo.querySelectorAll('.pestana')) {
+    const btnEjes = this.cuerpo.querySelector('#btn-ejes-fijos');
+    btnEjes.addEventListener('click', () => {
+      const activo = !this.grafica2d.ejesFijos;
+      btnEjes.classList.toggle('activa', activo);
+      btnEjes.setAttribute('aria-pressed', String(activo));
+      btnEjes.textContent = activo ? '🔒 Ejes fijos' : '⤢ Auto-escala';
+      this.grafica2d.setEjesFijos(activo);
+    });
+
+    for (const btn of this.cuerpo.querySelectorAll('.pestana[data-vista]')) {
       btn.addEventListener('click', () => {
-        for (const b of this.cuerpo.querySelectorAll('.pestana')) b.classList.toggle('activa', b === btn);
+        for (const b of this.cuerpo.querySelectorAll('.pestana[data-vista]')) b.classList.toggle('activa', b === btn);
         const vista = btn.dataset.vista;
+        btnEjes.hidden = vista === '3d';
         if (vista === '3d') {
           caja2d.hidden = true;
           caja3d.hidden = false;
