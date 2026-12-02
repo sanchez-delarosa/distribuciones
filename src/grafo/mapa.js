@@ -281,8 +281,9 @@ export class Mapa {
 
       // Medimos el tamaño natural de la tarjeta para recortar las flechas en su borde exacto.
       this.css.domElement.appendChild(ancla);
-      const hw = Math.ceil(tarjeta.offsetWidth / 2) + 3;
-      const hh = Math.ceil(tarjeta.offsetHeight / 2) + 3;
+      const margen = esNormal ? 8 : 3;
+      const hw = Math.ceil(tarjeta.offsetWidth / 2) + margen;
+      const hh = Math.ceil(tarjeta.offsetHeight / 2) + margen;
 
       const golpe = new THREE.Mesh(
         new THREE.PlaneGeometry(hw * 2 + 10, hh * 2 + 10),
